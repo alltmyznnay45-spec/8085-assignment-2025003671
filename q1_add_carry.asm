@@ -1,7 +1,8 @@
 
 ; Name: ali khalil ali
-; ID: 2025003671
+; Student ID: 2025003671
 ; Section: 6
+; Question: Q1 - 8-Bit Addition with Carry
 
 LDA 2500H
 MOV B,A
