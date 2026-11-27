@@ -1,17 +1,21 @@
 
 ; Name: ALI khalil ali
-; ID: 2025003671
+; Student ID: 2025003671
 ; Section: 6
+; Question: Q3 - Count Even and Odd Numbers
 
 LDA 2500H
 MOV D,A
+
 LXI H,2501H
 MVI B,00H
 MVI C,00H
+
 LOOP:
 MOV A,M
 ANI 01H
 JNZ ODD
+
 INR B
 JMP NEXT
 
@@ -22,8 +26,11 @@ NEXT:
 INX H
 DCR D
 JNZ LOOP
+
 MOV A,B
 STA 2600H
+
 MOV A,C
 STA 2601H
+
 HLT
